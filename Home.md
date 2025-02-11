@@ -210,19 +210,4 @@ BaseOptions(baseUrl: 'https://your.api.url')
 - [ ] State Persistence
 - [ ] Performance Optimization
 
-[View Full Roadmap →](https://github.com/saqrelfirgany/flutter_template/projects/1)
-```
-
-10. **Troubleshooting**
-```markdown
-# Common Issues 🔧
-
-## Dio Network Errors
-- Verify API endpoints
-- Check internet connection
-- Validate request/response models
-
-## Theme Not Updating
-- Check AdaptiveTheme configuration
-- Verify theme not overridden locally
 ```
